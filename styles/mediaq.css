@@ -1,0 +1,139 @@
+@media screen and (max-width:768px) {
+   
+    .header-section{
+    height: 100vh;
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+     }
+   
+   /*----What is Midori---*/  
+   .midori-description{
+  background-color: var(--background-light);
+  display: flex;
+  flex-direction: column-reverse;
+
+  height: 100%;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+ }
+
+.description-m{
+  padding-top: 3em;
+  padding-bottom: 3em;
+  display:block;
+  font-size: 1rem;
+  line-height: 2;
+  
+ 
+}
+.midori-image{
+  padding-bottom: 30px;
+}
+ .nav-items{
+  padding-bottom: 30px;
+ }
+
+ .japan p{
+  font-size: 2rem;
+ }
+  
+}
+/*----images---*/
+@media screen and (max-width: 768px) {
+.images-items{
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+  height: 100%;
+  justify-content: center;
+  
+}
+.image1{
+  display: flex;
+  flex-direction: column;
+  gap: 10;
+  perspective: 1000px;
+}
+.image1 img{
+ 
+ 
+
+ 
+
+  box-shadow: 0 8px 14px rgba(34, 61, 60, 0.5);
+  opacity: 0.5;
+
+  transition: all 1s ease;
+   
+
+  animation-name: pop;
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+  
+}
+.japan {
+    height: auto;
+    width: -webkit-fill-available;
+    background-color: var(--white-color);
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+}
+
+
+/*-----FAQ----*/
+@media screen and (max-width:768px){
+  .faq-section h1{
+    font-size: clamp(1.5 rem,calcu(7vw+1rem), 3rem);
+  }
+  .faq-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: min(3em, 5%);
+  }
+  .faq-items{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.japan-items{
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+  width: 100%;
+  padding: 4em 2em;
+  
+}
+}
+/***---Footer--**/
+@media screen and (max-width:768px){
+  .footer-section{
+ 
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+ 
+}
+.footer-image img{
+   
+  display: none;
+  
+
+}
+.get {
+  font-size: clamp(5rem, calc(7vw + 1rem), 10rem);
+}
+}
